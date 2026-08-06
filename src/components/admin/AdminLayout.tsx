@@ -16,7 +16,7 @@ import {
   SidebarProvider,
   SidebarTrigger,
 } from "@/components/ui/sidebar";
-import { LayoutDashboard, Package, FolderTree, ShoppingCart, Users, LogOut, Home, Star, Tag, Bell } from "lucide-react";
+import { LayoutDashboard, Package, FolderTree, ShoppingCart, Users, LogOut, Home, Star, Tag, Bell, Upload, User, Bug, PackageCheck, Droplets, Boxes } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const AdminLayout = () => {
@@ -138,9 +138,14 @@ const AdminLayout = () => {
     products: lang === "ar" ? "المنتجات" : "Products",
     categories: lang === "ar" ? "التصنيفات" : "Categories",
     orders: lang === "ar" ? "الطلبات" : "Orders",
+    orderPreparation: lang === "ar" ? "تجهيز الطلبات" : "Order Preparation",
     users: lang === "ar" ? "المستخدمون" : "Users",
     reviews: lang === "ar" ? "التقييمات" : "Reviews",
     coupons: lang === "ar" ? "الكوبونات" : "Coupons",
+bulkImport: lang === "ar" ? "استيراد بالجملة" : "Bulk Import",
+    systemDebug: lang === "ar" ? "تصحيح النظام" : "System Debug",
+    finishedGoods: lang === "ar" ? "المنتجات التامة" : "Finished Goods",
+    customers: lang === "ar" ? "العملاء" : "Customers",
     admin: lang === "ar" ? "إدارة روح" : "Rouh Admin",
     backToSite: lang === "ar" ? "العودة للموقع" : "Back to Site",
     logout: lang === "ar" ? "تسجيل الخروج" : "Sign Out",
@@ -151,9 +156,14 @@ const AdminLayout = () => {
     { title: t.products, url: "/admin/products", icon: Package },
     { title: t.categories, url: "/admin/categories", icon: FolderTree },
     { title: t.orders, url: "/admin/orders", icon: ShoppingCart },
+    { title: lang === "ar" ? "إدارة التصنيع" : "Manufacturing", url: "/admin/manufacturing", icon: Droplets },
+    { title: t.customers, url: "/admin/customers", icon: User },
     { title: t.users, url: "/admin/users", icon: Users },
     { title: t.reviews, url: "/admin/reviews", icon: Star },
     { title: t.coupons, url: "/admin/coupons", icon: Tag },
+{ title: t.bulkImport, url: "/admin/bulk-import", icon: Upload },
+    { title: t.finishedGoods, url: "/admin/finished-goods", icon: Boxes },
+    { title: t.systemDebug, url: "/admin/system-debug", icon: Bug },
   ];
 
   const isActive = (url: string) => location.pathname === url;

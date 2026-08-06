@@ -28,3 +28,8 @@
 - [x] Inventory flow test passes (raw material, purchase, sale, expense creation)
 - [x] Financial dashboard test passes (revenue & expenses include same-day records correctly)
 - [x] Test data cleaned up
+
+## Git / PR
+- [x] Branch `blackboxai/logic-fixes` created and committed (ce08e74)
+- [x] Branch pushed to origin
+- [ ] Create PR via https://github.com/jamaln02/rouh-perfume-new/pull/new/blackboxai/logic-fixes (gh CLI not installed)
